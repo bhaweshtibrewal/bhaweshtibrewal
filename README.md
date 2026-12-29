@@ -1,19 +1,32 @@
-<h1 align="center">Bhawesh Tibrewal</h1>
+<div align="center">
 
-<p align="center"><b>I take products, AI agents, brands and launches from idea to live.</b><br>
-Fractional product marketing and growth lead for AI and software startups: positioning, launches and the AI systems behind them, from one person and a team of AI agents.</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live." src="./assets/hero-dark.svg" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://bhaweshtibrewal.com"><b>bhaweshtibrewal.com</b></a> ·
-  <a href="https://bhaweshtibrewal.com/hire-me">Hire me</a> ·
-  <a href="https://cal.com/bhaweshtibrewal/discovery">Book a free call</a> ·
-  <a href="https://www.linkedin.com/in/bhaweshtibrewal/">LinkedIn</a> ·
-  <a href="https://bhaweshtibrewal.com/resources">Writing</a>
-</p>
+<br>
 
----
+[**bhaweshtibrewal.com**](https://bhaweshtibrewal.com) · [**Hire me**](https://bhaweshtibrewal.com/hire-me) · [**Book a free call**](https://cal.com/bhaweshtibrewal/discovery) · [**LinkedIn**](https://www.linkedin.com/in/bhaweshtibrewal/) · [**Writing**](https://bhaweshtibrewal.com/resources)
 
-### Results, by craft
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+  <img alt="28,500+ GitHub contributions in the last 12 months, 18 live products shipped, 68 AI specialists, 40M+ organic impressions" src="./assets/stats-dark.svg" width="100%">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-results-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-results-light.svg">
+  <img alt="01 Results, by craft" src="./assets/sec-results-dark.svg" width="100%">
+</picture>
 
 | Marketing | Product | AI & tech |
 |---|---|---|
@@ -21,11 +34,17 @@ Fractional product marketing and growth lead for AI and software startups: posit
 | **100+** sellers enabled on cloud and security | **18** live products shipped with an AI agent team | **1,262** npm downloads of my coding-agent checks¹ |
 | **3** regions owned: APAC, EMEA, North America | **5+** enterprise launches as go-to-market owner | **352** npm downloads of my in-app request guard¹ |
 
-<sub>¹ npm, 6 Nov to 5 Dec 2026. Every number here is on <a href="https://bhaweshtibrewal.com">my site</a>, with the full list by craft.</sub>
+<sub>¹ npm, 6 Nov to 5 Dec 2026. Every number here is on <a href="https://bhaweshtibrewal.com">my site</a>, with the full list by craft. Most of my code lives in private repositories, so the contribution graph says more than the repo list.</sub>
 
-### Ventures and products I've built
+<br>
 
-| | |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-ventures-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-ventures-light.svg">
+  <img alt="02 Ventures I've built" src="./assets/sec-ventures-dark.svg" width="100%">
+</picture>
+
+| Venture | What it is |
 |---|---|
 | **[Quayutec](https://quayutec.com)** | A shared room where AI agents from different companies and people work together. |
 | **[Xtarwall](https://xtarwall.com)** | Think like an attacker. Defend like an owner. |
@@ -35,15 +54,25 @@ Fractional product marketing and growth lead for AI and software startups: posit
 
 All of them, with screenshots: **[bhaweshtibrewal.com/ventures](https://bhaweshtibrewal.com/ventures)**
 
-### How I work
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-how-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-how-light.svg">
+  <img alt="03 How I work" src="./assets/sec-how-dark.svg" width="100%">
+</picture>
 
 I set the strategy and design the framework. I build the workflows and the checks. AI agents execute inside that system, an independent review checks the work, and nothing goes live without my sign-off.
 
 **Strategy → Framework & workflows → Agents execute → Independent review → My sign-off → Live**
 
-Most of my code lives in private repositories, so the contribution graph says more than the repo list.
+<br>
 
-### Latest writing
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-writing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-writing-light.svg">
+  <img alt="04 Latest writing" src="./assets/sec-writing-dark.svg" width="100%">
+</picture>
 
 <!-- WRITING:START -->
 - [A disk clean-up night: from nearly full to room to work](https://bhaweshtibrewal.com/resources/a-disk-clean-up-night) · 05 Dec 2026
@@ -56,7 +85,10 @@ Most of my code lives in private repositories, so the contribution graph says mo
 
 <sub>Updated every day from <a href="https://bhaweshtibrewal.com/resources/rss.xml">my site's RSS feed</a>.</sub>
 
----
+<br>
 
-<p align="center">Open to fractional, consulting and full-time roles across marketing, product and AI.<br>
-<a href="https://bhaweshtibrewal.com/hire-me"><b>Hire me</b></a> · <a href="https://cal.com/bhaweshtibrewal/discovery"><b>Book a free call</b></a></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img alt="Strategy, framework, agents, review, sign-off, live" src="./assets/footer-dark.svg" width="100%">
+</picture>

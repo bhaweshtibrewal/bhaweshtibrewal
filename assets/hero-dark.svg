@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live.">
+  <defs>
+    <radialGradient id="glow" cx="18%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#f2b35b" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#f2b35b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#f3efe71f" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="358" rx="20" fill="#07090d" stroke="#f3efe71f"/>
+  <rect x="1" y="1" width="1198" height="358" rx="20" fill="url(#grid)" opacity=".5"/>
+  <rect x="1" y="1" width="1198" height="358" rx="20" fill="url(#glow)"/>
+
+  <g transform="translate(56 0)">
+    <rect x="0" y="52" width="232" height="30" rx="15" fill="#f2b35b24"/>
+    <circle cx="18" cy="67" r="4" fill="#f2b35b">
+      <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="72" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1" fill="#f2b35b">OPEN TO FRACTIONAL WORK</text>
+
+    <text x="0" y="148" font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-2" fill="#f3efe7">Bhawesh Tibrewal</text>
+    <text x="0" y="192" font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#f3efe7">I take products, AI agents, brands and launches</text>
+    <text x="0" y="222" font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#f3efe7">from idea to <tspan fill="#f2b35b">live</tspan>.</text>
+    <text x="0" y="262" font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#8f8a82">Product marketing and growth for AI and software startups.</text>
+
+    <rect x="0" y="286" width="520" height="40" rx="10" fill="#0f131a" stroke="#f3efe71f"/>
+    <text x="18" y="311" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#8f8a82">$ <tspan fill="#f3efe7">ventures</tspan> <tspan fill="#f2b35b">quayutec · xtarwall · aiveyn · xtarvrse · bmg</tspan></text>
+  </g>
+
+  <g>
+    <rect x="770" y="40" width="370" height="282" rx="14" fill="#0f131a" stroke="#f3efe71f"/>
+    <text x="794" y="68" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1" fill="#8f8a82">HOW A LAUNCH RUNS</text>
+    <line x1="770" y1="78" x2="1140" y2="78" stroke="#f3efe71f"/>
+    
+    <g>
+      <circle cx="808" cy="104" r="5" fill="#8f8a82" opacity=".35"/>
+      <circle cx="808" cy="104" r="5" fill="#f2b35b" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="4.2s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="826" y="108" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#bdb8b0">Strategy</text>
+      <text x="1104" y="108" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8f8a82" text-anchor="end">ok</text>
+    </g><line x1="808" y1="111" x2="808" y2="132" stroke="#f3efe71f" stroke-width="2"/>
+    <g>
+      <circle cx="808" cy="138" r="5" fill="#8f8a82" opacity=".35"/>
+      <circle cx="808" cy="138" r="5" fill="#f2b35b" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="4.2s" begin="0.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="826" y="142" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#bdb8b0">Framework</text>
+      <text x="1104" y="142" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8f8a82" text-anchor="end">ok</text>
+    </g><line x1="808" y1="145" x2="808" y2="166" stroke="#f3efe71f" stroke-width="2"/>
+    <g>
+      <circle cx="808" cy="172" r="5" fill="#8f8a82" opacity=".35"/>
+      <circle cx="808" cy="172" r="5" fill="#f2b35b" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="4.2s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="826" y="176" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#bdb8b0">Agents execute</text>
+      <text x="1104" y="176" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8f8a82" text-anchor="end">ok</text>
+    </g><line x1="808" y1="179" x2="808" y2="200" stroke="#f3efe71f" stroke-width="2"/>
+    <g>
+      <circle cx="808" cy="206" r="5" fill="#8f8a82" opacity=".35"/>
+      <circle cx="808" cy="206" r="5" fill="#f2b35b" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="4.2s" begin="1.7999999999999998s" repeatCount="indefinite"/>
+      </circle>
+      <text x="826" y="210" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#bdb8b0">Independent review</text>
+      <text x="1104" y="210" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8f8a82" text-anchor="end">ok</text>
+    </g><line x1="808" y1="213" x2="808" y2="234" stroke="#f3efe71f" stroke-width="2"/>
+    <g>
+      <circle cx="808" cy="240" r="5" fill="#8f8a82" opacity=".35"/>
+      <circle cx="808" cy="240" r="5" fill="#f2b35b" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="4.2s" begin="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="826" y="244" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#bdb8b0">My sign-off</text>
+      <text x="1104" y="244" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8f8a82" text-anchor="end">ok</text>
+    </g><line x1="808" y1="247" x2="808" y2="268" stroke="#f3efe71f" stroke-width="2"/>
+    <g>
+      <circle cx="808" cy="274" r="5" fill="#8f8a82" opacity=".35"/>
+      <circle cx="808" cy="274" r="5" fill="#f2b35b" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="4.2s" begin="3.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="826" y="278" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#f3efe7">Live</text>
+      <text x="1104" y="278" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#f2b35b" text-anchor="end">shipped</text>
+    </g>
+  </g>
+</svg>
