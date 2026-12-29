@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="02 Ventures I've built">
-  <rect x="0" y="24" width="52" height="32" rx="8" fill="#b7791f1f"/>
-  <text x="26" y="45" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#b7791f" text-anchor="middle">02</text>
-  <text x="70" y="49" font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-.5" fill="#171006">Ventures I've built</text>
-  <text x="1198" y="47" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2" fill="#6f685e" text-anchor="end">LIVE AND RUNNING</text>
-  <line x1="0" y1="74" x2="1200" y2="74" stroke="#1710061f" stroke-width="1.5"/>
-</svg>

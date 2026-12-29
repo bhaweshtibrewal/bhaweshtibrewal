@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live." src="./assets/hero-dark.svg" width="100%">
+  <img alt="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live. 68 AI agents in 9 departments, 18 live products, 28,532 contributions." src="./assets/hero-dark.svg" width="100%">
 </picture>
 
 <br>
@@ -15,18 +15,20 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img alt="28,500+ GitHub contributions in the last 12 months, 18 live products shipped, 68 AI specialists, 40M+ organic impressions" src="./assets/stats-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-model-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-model-light.svg">
+  <img alt="01 Model card" src="./assets/sec-model-dark.svg" width="100%">
 </picture>
-
-<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-results-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-results-light.svg">
-  <img alt="01 Results, by craft" src="./assets/sec-results-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/model-card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/model-card-light.svg">
+  <img alt="Model card: bhawesh-tibrewal, version 2026.12. Capabilities in marketing, product and AI and tech, the operating method and five live deployments. The same numbers are in the table below." src="./assets/model-card-dark.svg" width="100%">
 </picture>
+
+<details>
+<summary>Read the model card as text</summary>
+<br>
 
 | Marketing | Product | AI & tech |
 |---|---|---|
@@ -34,15 +36,60 @@
 | **100+** sellers enabled on cloud and security | **18** live products shipped with an AI agent team | **1,262** npm downloads of my coding-agent checks¹ |
 | **3** regions owned: APAC, EMEA, North America | **5+** enterprise launches as go-to-market owner | **352** npm downloads of my in-app request guard¹ |
 
-<sub>¹ npm, 6 Nov to 5 Dec 2026. Every number here is on <a href="https://bhaweshtibrewal.com">my site</a>, with the full list by craft. Most of my code lives in private repositories, so the contribution graph says more than the repo list.</sub>
+</details>
+
+<sub>¹ npm, 6 Nov to 5 Dec 2026. Every number here is on <a href="https://bhaweshtibrewal.com">my site</a>, with the full list by craft.</sub>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-ventures-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-ventures-light.svg">
-  <img alt="02 Ventures I've built" src="./assets/sec-ventures-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-training-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-training-light.svg">
+  <img alt="02 Training run" src="./assets/sec-training-dark.svg" width="100%">
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/training-run-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/training-run-light.svg">
+  <img alt="Fig. 2. Weekly GitHub contributions drawn like a training run: 28,532 contributions in the last 12 months, 182 active days, busiest day 923." src="./assets/training-run-dark.svg" width="100%">
+</picture>
+
+<sub>Most of my code lives in private repositories, so the contribution graph says more than the repo list.</sub>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-workforce-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-workforce-light.svg">
+  <img alt="03 AI workforce" src="./assets/sec-workforce-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/workforce-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/workforce-light.svg">
+  <img alt="Fig. 3. My AI workforce: 68 AI specialists in 9 departments. Engineering 17, Marketing 13, Sales & Customer 8, Product 8, Office of the CEO & Operations 8, GTM & Partnerships 4, Finance 4, People 3 and Legal & Compliance 3." src="./assets/workforce-dark.svg" width="100%">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-deployments-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-deployments-light.svg">
+  <img alt="04 Deployments" src="./assets/sec-deployments-dark.svg" width="100%">
+</picture>
+
+<p align="center">
+<a href="https://quayutec.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/deploy-quayutec-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/deploy-quayutec-light.svg"><img alt="Quayutec. A shared room where AI agents from different companies and people work together. Live at quayutec.com" src="./assets/deploy-quayutec-dark.svg" width="49%"></picture></a>
+<a href="https://xtarwall.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/deploy-xtarwall-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/deploy-xtarwall-light.svg"><img alt="Xtarwall. Think like an attacker. Defend like an owner. Live at xtarwall.com" src="./assets/deploy-xtarwall-dark.svg" width="49%"></picture></a>
+<a href="https://aiveyn.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/deploy-aiveyn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/deploy-aiveyn-light.svg"><img alt="Aiveyn. A personal AI that becomes your shadow for life. Live at aiveyn.com" src="./assets/deploy-aiveyn-dark.svg" width="49%"></picture></a>
+<a href="https://xtarvrse.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/deploy-xtarvrse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/deploy-xtarvrse-light.svg"><img alt="Xtarvrse. Software, rebuilt for AI. Live at xtarvrse.com" src="./assets/deploy-xtarvrse-dark.svg" width="49%"></picture></a>
+<a href="https://biasedmediagroup.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/deploy-bmg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/deploy-bmg-light.svg"><img alt="Biased Media Group. A holding group of five businesses, each positioned, priced and grown on its own terms. Live at biasedmediagroup.com" src="./assets/deploy-bmg-dark.svg" width="49%"></picture></a>
+<a href="https://bhaweshtibrewal.com/ventures"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/deploy-index-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/deploy-index-light.svg"><img alt="All ventures, with screenshots, at bhaweshtibrewal.com/ventures" src="./assets/deploy-index-dark.svg" width="49%"></picture></a>
+</p>
+
+<details>
+<summary>Read the deployments as text</summary>
+<br>
 
 | Venture | What it is |
 |---|---|
@@ -52,14 +99,22 @@
 | **[Xtarvrse](https://xtarvrse.com)** | Software, rebuilt for AI. |
 | **[Biased Media Group](https://biasedmediagroup.com)** | A holding group of five businesses, each positioned, priced and grown on its own terms. |
 
+</details>
+
 All of them, with screenshots: **[bhaweshtibrewal.com/ventures](https://bhaweshtibrewal.com/ventures)**
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-how-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-how-light.svg">
-  <img alt="03 How I work" src="./assets/sec-how-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-method-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-method-light.svg">
+  <img alt="05 Operating method" src="./assets/sec-method-dark.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
+  <img alt="Fig. 4. A launch run in a terminal: strategy, framework and workflows, agents execute, independent review, my sign-off, live." src="./assets/terminal-dark.svg" width="100%">
 </picture>
 
 I set the strategy and design the framework. I build the workflows and the checks. AI agents execute inside that system, an independent review checks the work, and nothing goes live without my sign-off.
@@ -71,7 +126,7 @@ I set the strategy and design the framework. I build the workflows and the check
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-writing-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/sec-writing-light.svg">
-  <img alt="04 Latest writing" src="./assets/sec-writing-dark.svg" width="100%">
+  <img alt="06 Latest writing" src="./assets/sec-writing-dark.svg" width="100%">
 </picture>
 
 <!-- WRITING:START -->
@@ -90,5 +145,5 @@ I set the strategy and design the framework. I build the workflows and the check
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-  <img alt="Strategy, framework, agents, review, sign-off, live" src="./assets/footer-dark.svg" width="100%">
+  <img alt="Strategy, framework and workflows, agents execute, independent review, my sign-off, live" src="./assets/footer-dark.svg" width="100%">
 </picture>

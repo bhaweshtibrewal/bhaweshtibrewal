@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="236" viewBox="0 0 588 236" role="img" aria-label="All ventures. All of them, with screenshots. bhaweshtibrewal.com/ventures"><style>.s{font-family:Inter, Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}.m{font-family:'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}</style><defs><radialGradient id="g"><stop offset="0" stop-color="#b7791f" stop-opacity=".1"/><stop offset="1" stop-color="#b7791f" stop-opacity="0"/></radialGradient><clipPath id="c"><rect x="1" y="1" width="586" height="234" rx="14"/></clipPath></defs>
+<rect x=".5" y=".5" width="587" height="235" rx="14" fill="#faf8f3" stroke="#1710061f"/>
+<g clip-path="url(#c)"><circle cx="492" cy="118" r="150" fill="url(#g)"/></g>
+<text class="m" x="32" y="46" font-size="12.5" fill="#a8a195" letter-spacing="1.4">INDEX · ALL VENTURES</text>
+<text class="s" x="31" y="100" font-size="34" fill="#171006" font-weight="700" letter-spacing="-1">All ventures</text>
+<text class="m" x="32" y="130" font-size="15.5" fill="#b7791f">bhaweshtibrewal.com/ventures</text>
+<path d="M301.8 128l7 -7m-5.5 0h5.5v5.5" stroke="#b7791f" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="s" x="32" y="166" font-size="16" fill="#4a443b">All of them, with screenshots.</text>
+<circle cx="492" cy="118" r="46" fill="none" stroke="#1710063d"/><circle cx="492" cy="72" r="3.2" fill="#6f685e"/><circle cx="535.7" cy="103.8" r="3.2" fill="#6f685e"/><circle cx="519" cy="155.2" r="3.2" fill="#6f685e"/><circle cx="465" cy="155.2" r="3.2" fill="#6f685e"/><circle cx="448.3" cy="103.8" r="3.2" fill="#6f685e"/><g fill="none" stroke="#b7791f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M476 118H508M497 107L508 118L497 129"/><animateTransform attributeName="transform" type="translate" values="-3 0;4 0;-3 0" dur="2.6s" repeatCount="indefinite"/></g>
+</svg>
