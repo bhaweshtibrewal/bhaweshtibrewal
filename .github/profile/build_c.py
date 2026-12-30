@@ -37,6 +37,7 @@ TOTAL = sum(c for _, c in DEPTS)
 WORDS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen".split()
 NDEPT = WORDS[len(DEPTS)] if len(DEPTS) < len(WORDS) else str(len(DEPTS))
 OUT = HERE / "assets"
+OWNER = "bhaweshtibrewal"
 
 THEMES = {
     "dark": dict(bg="#070605", ink="#f6efe4", ink2="#cbc0b0", ink3="#968a7a", ink4="#5f564a",
@@ -747,6 +748,8 @@ def readme():
 {ch["workforce"]}
 
 {pic("workforce", f"My AI crew as {NDEPT} orbiting clouds, one particle per agent: {TOTAL} AI agents in {len(DEPTS)} departments. {depts}.")}
+
+<p align="center"><a href="https://{OWNER}.github.io/xtarvrse-skills/"><b>Meet all {TOTAL} AI agents</b></a> · <a href="https://github.com/{OWNER}/xtarvrse-skills">The crew on GitHub</a> · free and open source</p>
 
 <br>
 
