@@ -1,9 +1,11 @@
-  17 Engineering
-  13 Marketing
-   8 Sales & Customer
+  30 Marketing
+  23 Engineering
+  15 Operations
+  12 Sales
+   8 Design
    8 Product
-   8 Office of the CEO & Operations
-   4 GTM & Partnerships
-   4 Finance
+   6 Security
+   3 Finance
+   3 Legal
+   3 Customer success
    3 People
-   3 Legal & Compliance

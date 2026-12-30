@@ -19,6 +19,23 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parents[1]
+
+
+def departments():
+    """departments.txt: one "<count> <department>" line each. The daily Action writes it from the hub catalogue
+    (the public AI crew), so the agent and department numbers follow the live crew."""
+    out = []
+    for ln in (BASE / "departments.txt").read_text().splitlines():
+        m = re.match(r"\s*(\d+)\s+(.+?)\s*$", ln)
+        if m:
+            out.append((m.group(2), int(m.group(1))))
+    return out
+
+
+DEPTS = departments()
+TOTAL = sum(c for _, c in DEPTS)
+WORDS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen".split()
+NDEPT = WORDS[len(DEPTS)] if len(DEPTS) < len(WORDS) else str(len(DEPTS))
 OUT = HERE / "assets"
 
 THEMES = {
@@ -52,18 +69,19 @@ CAPS = [
     ("PRODUCT", [("30%", "shorter go-to-market cycles after rebuilding launch governance", None),
                  ("18", "live products shipped with an AI agent team", None),
                  ("5+", "enterprise launches as go-to-market owner", None)]),
-    ("AI & TECH", [("68", "AI specialists in 9 departments in my AI workforce", None),
+    ("AI & TECH", [(str(TOTAL), f"free, open-source AI agents in {len(DEPTS)} departments in my AI crew", None),
                    ("1,262", "npm downloads of my coding-agent checks", "npm · 6 Nov to 5 Dec 2026"),
                    ("352", "npm downloads of my in-app request guard", "npm · 6 Nov to 5 Dec 2026")]),
 ]
 CHAPTERS = [("01", "results", "The results", "MARKETING · PRODUCT · AI & TECH"),
             ("02", "terrain", "The terrain", "GITHUB · LAST 12 MONTHS"),
-            ("03", "workforce", "The workforce", "68 SPECIALISTS · 9 DEPARTMENTS"),
+            ("03", "workforce", "The workforce", f"{TOTAL} AI AGENTS · {len(DEPTS)} DEPARTMENTS"),
             ("04", "ventures", "The ventures", "5 VENTURES · LIVE"),
             ("05", "method", "The method", "ONE PERSON + AN AI WORKFORCE"),
             ("06", "writing", "The writing", "UPDATED DAILY")]
 LABEL_LINES = {"Sales & Customer": ["Sales &", "Customer"], "Office of the CEO & Operations": ["Office of the CEO", "& Operations"],
-               "GTM & Partnerships": ["GTM &", "Partnerships"], "Legal & Compliance": ["Legal &", "Compliance"]}
+               "GTM & Partnerships": ["GTM &", "Partnerships"], "Legal & Compliance": ["Legal &", "Compliance"],
+               "Customer success": ["Customer", "success"]}
 MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 WEEKDAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"]
 
@@ -230,17 +248,6 @@ def orbit(cx, cy, rx, ry, tilt, dur, count, r, fill, t, rev=False, phase=0.0, ri
     return out + "</g>"
 
 
-def departments():
-    out = []
-    for ln in (BASE / "departments.txt").read_text().splitlines():
-        m = re.match(r"\s*(\d+)\s+(.+?)\s*$", ln)
-        if m:
-            out.append((m.group(2), int(m.group(1))))
-    return out
-
-
-DEPTS = departments()
-TOTAL = sum(c for _, c in DEPTS)
 
 
 def calendar():
@@ -506,16 +513,18 @@ def workforce(t):
     W, H = 1200, 480
     rnd = random.Random(68)
     radii = [12.5 * math.sqrt(c) for _, c in DEPTS]
-    gap = (W - 140 - 2 * sum(radii)) / (len(DEPTS) - 1)
+    # Each cluster gets a slot at least as wide as its label, then the slots stretch to fill the row.
+    slot = [max(2 * R + 12, 7.4 * max(len(w) for w in LABEL_LINES.get(nm, [nm])) + 14) for (nm, _), R in zip(DEPTS, radii)]
+    k = (W - 140) / sum(slot)
     b, cents, x, defs = [], [], 70.0, clip_def(W, H)
-    for i, R in enumerate(radii):
-        cents.append((x + R, 226 + 24 * math.sin(i * 1.15 + .4)))
-        x += 2 * R + gap
+    for i, sw in enumerate(slot):
+        cents.append((x + sw * k / 2, 226 + 24 * math.sin(i * 1.15 + .4)))
+        x += sw * k
     spine = cr([(-40, 250)] + cents + [(1240, 214)], n)
     b.append(f'<g clip-path="url(#clip)"><path d="{spine}" class="hl" stroke="{t["ink"]}" stroke-opacity="{t["hair"] + .04:.2f}"/>'
              f'<g class="fl"><path d="{spine}" class="fct" stroke="{t["amber"]}" opacity=".5"/><path d="{spine}" class="fc" stroke="{t["hot"]}"/>'
              f'<path d="{spine}" class="fa" stroke="{t["ink3"]}"/></g></g>')
-    b.append(tx(56, 54, "ONE PARTICLE IS ONE AI SPECIALIST", 12.5, t["ink3"], "m", ls=2.2))
+    b.append(tx(56, 54, "ONE PARTICLE IS ONE AI AGENT", 12.5, t["ink3"], "m", ls=2.2))
     b.append(tx(1144, 54, f"{TOTAL} IN {len(DEPTS)} DEPARTMENTS", 12.5, t["ink3"], "m", a="end", ls=2.2))
     for i, ((name, cnt), R, (cx, cy)) in enumerate(zip(DEPTS, radii, cents)):
         defs += glow_def(f"c{i}", t, cx, cy, R * 1.9, a=t["glow"] * 1.15)
@@ -537,7 +546,7 @@ def workforce(t):
         b.append(tx(cx, 384, str(cnt), 30, t["ink"], w=300, a="middle", ls=-.8))
         for li, ln in enumerate(LABEL_LINES.get(name, [name])):
             b.append(tx(cx, 410 + li * 18, ln, 13.5, t["ink2"], a="middle"))
-    label = (f"My AI workforce as nine orbiting clouds of particles, one particle per specialist: {TOTAL} AI specialists in "
+    label = (f"My AI crew as {NDEPT} orbiting clouds of particles, one particle per agent: {TOTAL} AI agents in "
              f"{len(DEPTS)} departments. " + ", ".join(f"{nm} {c}" for nm, c in DEPTS[:-1]) + f" and {DEPTS[-1][0]} {DEPTS[-1][1]}.")
     return svg(W, H, label, "\n".join(b), t, defs, flow_css())
 
@@ -717,7 +726,7 @@ def readme():
 
 | Marketing | Product | AI & tech |
 |---|---|---|
-| **40M+** organic impressions across a festive campaign season | **30%** shorter go-to-market cycles after rebuilding launch governance | **68** AI specialists in 9 departments in my AI workforce |
+| **40M+** organic impressions across a festive campaign season | **30%** shorter go-to-market cycles after rebuilding launch governance | **{TOTAL}** free, open-source AI agents in {len(DEPTS)} departments in my AI crew |
 | **100+** sellers enabled on cloud and security | **18** live products shipped with an AI agent team | **1,262** npm downloads of my coding-agent checks¹ |
 | **3** regions owned: APAC, EMEA, North America | **5+** enterprise launches as go-to-market owner | **352** npm downloads of my in-app request guard¹ |
 
@@ -737,7 +746,7 @@ def readme():
 
 {ch["workforce"]}
 
-{pic("workforce", f"My AI workforce as nine orbiting clouds, one particle per specialist: {TOTAL} AI specialists in {len(DEPTS)} departments. {depts}.")}
+{pic("workforce", f"My AI crew as {NDEPT} orbiting clouds, one particle per agent: {TOTAL} AI agents in {len(DEPTS)} departments. {depts}.")}
 
 <br>
 

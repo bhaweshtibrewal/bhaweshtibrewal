@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live. 68 AI agents in 9 departments, 18 live products, 31,129 contributions." src="./assets/hero-dark.svg" width="100%">
+  <img alt="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live. 114 AI agents in 11 departments, 18 live products, 31,489 contributions." src="./assets/hero-dark.svg" width="100%">
 </picture>
 
 <br>
@@ -32,7 +32,7 @@
 
 | Marketing | Product | AI & tech |
 |---|---|---|
-| **40M+** organic impressions across a festive campaign season | **30%** shorter go-to-market cycles after rebuilding launch governance | **68** AI specialists in 9 departments in my AI workforce |
+| **40M+** organic impressions across a festive campaign season | **30%** shorter go-to-market cycles after rebuilding launch governance | **114** free, open-source AI agents in 11 departments in my AI crew |
 | **100+** sellers enabled on cloud and security | **18** live products shipped with an AI agent team | **1,262** npm downloads of my coding-agent checks¹ |
 | **3** regions owned: APAC, EMEA, North America | **5+** enterprise launches as go-to-market owner | **352** npm downloads of my in-app request guard¹ |
 
@@ -51,7 +51,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/terrain-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/terrain-light.svg">
-  <img alt="A year of GitHub contributions drawn as a terrain, one ridgeline per week: 31,129 contributions in the last 12 months, 180 active days, busiest day 1157." src="./assets/terrain-dark.svg" width="100%">
+  <img alt="A year of GitHub contributions drawn as a terrain, one ridgeline per week: 31,489 contributions in the last 12 months, 180 active days, busiest day 1157." src="./assets/terrain-dark.svg" width="100%">
 </picture>
 
 <sub>Most of my code lives in private repositories, so the contribution graph says more than the repo list.</sub>
@@ -67,7 +67,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/workforce-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/workforce-light.svg">
-  <img alt="My AI workforce as nine orbiting clouds, one particle per specialist: 68 AI specialists in 9 departments. Engineering 17, Marketing 13, Sales & Customer 8, Product 8, Office of the CEO & Operations 8, GTM & Partnerships 4, Finance 4, People 3 and Legal & Compliance 3." src="./assets/workforce-dark.svg" width="100%">
+  <img alt="My AI crew as eleven orbiting clouds, one particle per agent: 114 AI agents in 11 departments. Marketing 30, Engineering 23, Operations 15, Sales 12, Design 8, Product 8, Security 6, Finance 3, Legal 3, Customer success 3 and People 3." src="./assets/workforce-dark.svg" width="100%">
 </picture>
 
 <br>
