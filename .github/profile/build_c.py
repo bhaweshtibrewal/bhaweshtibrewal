@@ -749,7 +749,7 @@ def readme():
 
 {pic("workforce", f"My AI crew as {NDEPT} orbiting clouds, one particle per agent: {TOTAL} AI agents in {len(DEPTS)} departments. {depts}.")}
 
-<p align="center"><a href="https://{OWNER}.github.io/xtarvrse-skills/"><b>Meet all {TOTAL} AI agents</b></a> · <a href="https://github.com/{OWNER}/xtarvrse-skills">The crew on GitHub</a> · free and open source</p>
+<p align="center"><a href="https://bhaweshtibrewal.com/ai-agents/"><b>Meet all {TOTAL} AI agents</b></a> · <a href="https://github.com/{OWNER}/ai-agents">The crew on GitHub</a> · free and open source</p>
 
 <br>
 

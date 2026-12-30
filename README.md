@@ -70,7 +70,7 @@
   <img alt="My AI crew as eleven orbiting clouds, one particle per agent: 115 AI agents in 11 departments. Marketing 30, Engineering 23, Operations 16, Sales 12, Design 8, Product 8, Security 6, Finance 3, Legal 3, Customer success 3 and People 3." src="./assets/workforce-dark.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://bhaweshtibrewal.github.io/xtarvrse-skills/"><b>Meet all 115 AI agents</b></a> · <a href="https://github.com/bhaweshtibrewal/xtarvrse-skills">The crew on GitHub</a> · free and open source</p>
+<p align="center"><a href="https://bhaweshtibrewal.com/ai-agents/"><b>Meet all 115 AI agents</b></a> · <a href="https://github.com/bhaweshtibrewal/ai-agents">The crew on GitHub</a> · free and open source</p>
 
 <br>
 

@@ -22,7 +22,7 @@ import urllib.request
 
 USER = os.environ.get("GH_USER") or os.environ.get("GITHUB_REPOSITORY_OWNER") or "bhaweshtibrewal"
 NPM_PACKAGE = f"{USER}-crew"
-EXTRA = {"frontier-mode", "xtarvrse-skills", f"{USER}-crew"}
+EXTRA = {"frontier-mode", "ai-agents", f"{USER}-crew"}
 TOPIC = "xtarvrse"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "stats", "crew-stats.csv")
 FIELDS = [

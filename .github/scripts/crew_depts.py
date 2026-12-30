@@ -1,6 +1,6 @@
 """Writes departments.txt ("<count> <department>" per line) from the hub catalogue: the public AI crew, live."""
 import collections, json, re, sys, urllib.request
-URL = "https://raw.githubusercontent.com/" + "bhaweshtibrewal" + "/xtarvrse-skills/main/catalog/skills.json"
+URL = "https://raw.githubusercontent.com/" + "bhaweshtibrewal" + "/ai-agents/main/catalog/skills.json"
 data = json.loads(urllib.request.urlopen(urllib.request.Request(URL, headers={"User-Agent": "profile-refresh/1.0"}), timeout=30).read())
 skills = data["skills"] if isinstance(data, dict) else data
 # Every AI agent counts, Frontier Mode (the operating mode, area operations) too: 115 (his words 30 Dec 12:18 and 13:17).
