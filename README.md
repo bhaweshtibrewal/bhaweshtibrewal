@@ -72,6 +72,8 @@
 
 <p align="center"><a href="https://bhaweshtibrewal.com/ai-agents/"><b>Meet all 116 AI agents</b></a> · <a href="https://github.com/bhaweshtibrewal/ai-agents">The crew on GitHub</a> · free and open source</p>
 
+<p align="center">An agent got something wrong or one is missing? <a href="https://github.com/bhaweshtibrewal/ai-agents/blob/main/CONTRIBUTING.md"><b>Your help is welcome</b></a>, also without code.</p>
+
 <br>
 
 <picture>
