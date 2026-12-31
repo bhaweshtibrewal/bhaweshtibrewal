@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live. 116 AI agents in 11 departments, 18 live products, 32,745 contributions." src="./assets/hero-dark.svg" width="100%">
+  <img alt="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live. 116 AI agents in 11 departments, 18 live products, 34,569 contributions." src="./assets/hero-dark.svg" width="100%">
 </picture>
 
 <br>
@@ -51,7 +51,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/terrain-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/terrain-light.svg">
-  <img alt="A year of GitHub contributions drawn as a terrain, one ridgeline per week: 32,745 contributions in the last 12 months, 180 active days, busiest day 1905." src="./assets/terrain-dark.svg" width="100%">
+  <img alt="A year of GitHub contributions drawn as a terrain, one ridgeline per week: 34,569 contributions in the last 12 months, 181 active days, busiest day 2451." src="./assets/terrain-dark.svg" width="100%">
 </picture>
 
 <sub>Most of my code lives in private repositories, so the contribution graph says more than the repo list.</sub>
