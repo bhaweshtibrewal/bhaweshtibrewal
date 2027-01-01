@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live. 116 AI agents in 11 departments, 18 live products, 34,569 contributions." src="./assets/hero-dark.svg" width="100%">
+  <img alt="Bhawesh Tibrewal. I take products, AI agents, brands and launches from idea to live. 116 AI agents in 11 departments, 18 live products, 35,151 contributions." src="./assets/hero-dark.svg" width="100%">
 </picture>
 
 <br>
@@ -51,7 +51,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/terrain-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/terrain-light.svg">
-  <img alt="A year of GitHub contributions drawn as a terrain, one ridgeline per week: 34,569 contributions in the last 12 months, 181 active days, busiest day 2451." src="./assets/terrain-dark.svg" width="100%">
+  <img alt="A year of GitHub contributions drawn as a terrain, one ridgeline per week: 35,151 contributions in the last 12 months, 182 active days, busiest day 2450." src="./assets/terrain-dark.svg" width="100%">
 </picture>
 
 <sub>Most of my code lives in private repositories, so the contribution graph says more than the repo list.</sub>
@@ -71,8 +71,6 @@
 </picture>
 
 <p align="center"><a href="https://bhaweshtibrewal.com/ai-agents/"><b>Meet all 116 AI agents</b></a> · <a href="https://github.com/bhaweshtibrewal/ai-agents">The crew on GitHub</a> · free and open source</p>
-
-<p align="center">An agent got something wrong or one is missing? <a href="https://github.com/bhaweshtibrewal/ai-agents/blob/main/CONTRIBUTING.md"><b>Your help is welcome</b></a>, also without code.</p>
 
 <br>
 
